@@ -35,6 +35,11 @@ TABLE OF CONTENTS:
 
 ---------------------------------------------------------------------------- */
 
+/*
+ * Neutral colours are literal copies of `@wordpress/theme` 5.2.1 tokens, named in the comment beside each value.
+ * This stylesheet loads on the front end, where `design-tokens.css` is not enqueued.
+ */
+
 /**
  * 1.0 Button Layouts
  */
@@ -202,8 +207,8 @@ TABLE OF CONTENTS:
 .wp-core-ui .button-secondary:disabled,
 .wp-core-ui .button-secondary.disabled,
 .wp-core-ui .button-disabled {
-	color: #8a8a8a !important;
-	border-color: #d8d8d8 !important;
+	color: #8b8b8b !important; /* --wpds-color-foreground-interactive-neutral-disabled */
+	border-color: #dbdbdb !important; /* --wpds-color-stroke-interactive-neutral-disabled */
 	background: transparent !important;
 	box-shadow: none !important;
 	cursor: default;
@@ -212,7 +217,7 @@ TABLE OF CONTENTS:
 
 .wp-core-ui .button[aria-disabled="true"],
 .wp-core-ui .button-secondary[aria-disabled="true"] {
-	color: #8a8a8a !important;
+	color: #8b8b8b !important; /* --wpds-color-foreground-interactive-neutral-disabled */
 	cursor: default;
 }
 
@@ -306,9 +311,9 @@ TABLE OF CONTENTS:
 .wp-core-ui .button-primary:disabled,
 .wp-core-ui .button-primary-disabled,
 .wp-core-ui .button-primary.disabled {
-	color: #8a8a8a !important;
-	background: #e2e2e2 !important;
-	border-color: #e2e2e2 !important;
+	color: #8b8b8b !important; /* --wpds-color-foreground-interactive-brand-strong-disabled */
+	background: #e5e5e5 !important; /* --wpds-color-background-interactive-brand-strong-disabled */
+	border-color: #e5e5e5 !important; /* --wpds-color-background-interactive-brand-strong-disabled */
 	box-shadow: none !important;
 	text-shadow: none !important;
 	cursor: default;

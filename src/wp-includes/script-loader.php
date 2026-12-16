@@ -1603,7 +1603,7 @@ function wp_default_styles( $styles ) {
 	 */
 	$styles->add( 'common', "/wp-admin/css/common$suffix.css", array( 'wp-theme' ) );
 	$styles->add( 'forms', "/wp-admin/css/forms$suffix.css", array( 'wp-theme' ) );
-	$styles->add( 'admin-menu', "/wp-admin/css/admin-menu$suffix.css" );
+	$styles->add( 'admin-menu', "/wp-admin/css/admin-menu$suffix.css", array( 'wp-theme' ) );
 	$styles->add( 'dashboard', "/wp-admin/css/dashboard$suffix.css", array( 'wp-theme' ) );
 	$styles->add( 'list-tables', "/wp-admin/css/list-tables$suffix.css", array( 'wp-theme' ) );
 	$styles->add( 'edit', "/wp-admin/css/edit$suffix.css", array( 'wp-theme' ) );
