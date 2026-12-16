@@ -4,7 +4,7 @@
 }
 
 #customize-theme-controls #accordion-section-menu_locations > .accordion-section-title {
-	border-bottom-color: #dcdcde;
+	border-bottom-color: var(--wpds-color-stroke-surface-neutral);
 	margin-top: 15px;
 }
 
@@ -66,7 +66,7 @@
 .wp-customizer .menu-item-bar .menu-item-handle {
 	width: 100%;
 	max-width: 100%;
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 }
 
 .wp-customizer .menu-item-handle .item-title {
@@ -133,7 +133,7 @@
 
 .menu-item-reorder-nav {
 	display: none;
-	background-color: #fff;
+	background-color: var(--wpds-color-background-surface-neutral-strong);
 	position: absolute;
 	top: 0;
 	right: 0;
@@ -211,7 +211,7 @@
 
 .wp-customizer .control-section-nav_menu .menu-location-settings {
 	margin-top: 24px;
-	border-top: 1px solid #dcdcde;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .wp-customizer .control-section-nav_menu .menu-location-settings,
@@ -236,14 +236,14 @@
 }
 
 #customize-controls .customize-info.open.active-menu-screen-options .customize-help-toggle {
-	color: #50575e;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 }
 
 /* Screen Options */
 .customize-screen-options-toggle {
 	background: none;
 	border: none;
-	color: #50575e;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 	cursor: pointer;
 	margin: 0;
 	padding: 20px;
@@ -299,8 +299,8 @@
 
 .wp-customizer #screen-options-wrap {
 	display: none;
-	background: #fff;
-	border-top: 1px solid #dcdcde;
+	background: var(--wpds-color-background-surface-neutral-strong);
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 	padding: 4px 15px 15px;
 }
 
@@ -328,7 +328,7 @@
 	display: block;
 	padding: 1px 2px 1px 0;
 	border-radius: 50%;
-	color: #50575e;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 	font: 400 20px/1 dashicons;
 	-webkit-font-smoothing: antialiased;
 	-moz-osx-font-smoothing: grayscale;
@@ -685,7 +685,7 @@
 #available-menu-items .accordion-section-title {
 	border-left: none;
 	border-right: none;
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 	transition: background-color 0.15s;
 	/* Reset the value inherited from the base .accordion-section-title style. Ticket #37589. */
 	-webkit-user-select: auto;
@@ -705,12 +705,12 @@
 #available-menu-items .accordion-section-title:hover .toggle-indicator::before,
 #available-menu-items .button-link:hover .toggle-indicator::before,
 #available-menu-items .button-link:focus .toggle-indicator::before {
-	color: #1d2327;
+	color: var(--wpds-color-foreground-interactive-neutral-weak-active);
 }
 
 #available-menu-items .open .accordion-section-title .toggle-indicator::before {
 	content: "\f142";
-	color: #1d2327;
+	color: var(--wpds-color-foreground-interactive-neutral-weak-active);
 }
 
 #available-menu-items .available-menu-items-list {
@@ -782,7 +782,7 @@
 .menu-name-field.invalid:focus,
 #available-menu-items .new-content-item .create-item-input.invalid,
 #available-menu-items .new-content-item .create-item-input.invalid:focus {
-	border: 1px solid #d63638;
+	border: 1px solid var(--wpds-color-stroke-interactive-error);
 }
 
 #available-menu-items .menu-item-handle .item-type {
@@ -812,7 +812,7 @@
 	position: absolute;
 	top: 1px;
 	left: 1px;
-	color: #8c8f94;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 	width: 30px;
 	height: 38px;
 	box-shadow: none;
@@ -822,7 +822,7 @@
 }
 
 #available-menu-items .menu-item-handle .item-add:focus {
-	color: #1d2327;
+	color: var(--wpds-color-foreground-interactive-neutral-weak-active);
 }
 
 #available-menu-items .item-add::before {
@@ -938,7 +938,7 @@ body.adding-menu-items #customize-preview iframe {
 	padding: 10px 15px 10px 8px;
 	cursor: default;
 	opacity: 0.5;
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 	color: #50575e;
 }
 
@@ -951,7 +951,7 @@ body.adding-menu-items #customize-preview iframe {
 /* Add/delete Menus */
 
 #customize-theme-controls .control-panel-content .control-section-nav_menu:nth-last-child(2) .accordion-section-title {
-	border-bottom-color: #dcdcde;
+	border-bottom-color: var(--wpds-color-stroke-surface-neutral);
 }
 
 /* @todo update selector */

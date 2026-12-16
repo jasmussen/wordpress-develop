@@ -102,8 +102,8 @@ body:not(.ready) #customize-save-button-wrapper .save {
 	z-index: -1;
 	background: var(--wpds-color-background-surface-neutral-weak);
 	transition: left 0.18s;
-	border-right: 1px solid #dcdcde;
-	border-left: 1px solid #dcdcde;
+	border-right: 1px solid var(--wpds-color-stroke-surface-neutral);
+	border-left: 1px solid var(--wpds-color-stroke-surface-neutral);
 	height: 100%;
 }
 
@@ -193,7 +193,7 @@ body.trashing #publish-settings {
 }
 
 #customize-header-actions {
-	border-bottom: 1px solid #dcdcde;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 #customize-controls .wp-full-overlay-sidebar-content {
@@ -207,14 +207,14 @@ body.trashing #publish-settings {
 
 #customize-controls .customize-info {
 	border: none;
-	border-bottom: 1px solid #dcdcde;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 	margin-bottom: 15px;
 }
 
 #customize-control-changeset_status .customize-inside-control-row,
 #customize-control-changeset_preview_link input {
-	background-color: #fff;
-	border-bottom: 1px solid #dcdcde;
+	background-color: var(--wpds-color-background-surface-neutral-strong);
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 	box-sizing: content-box;
 	width: 100%;
 	margin-left: -12px;
@@ -243,7 +243,7 @@ body.trashing #publish-settings {
 }
 
 #customize-controls .date-input:invalid {
-	border-color: #d63638;
+	border-color: var(--wpds-color-stroke-interactive-error);
 }
 
 #customize-control-changeset_status .customize-inside-control-row {
@@ -253,7 +253,7 @@ body.trashing #publish-settings {
 }
 
 #customize-control-changeset_status .customize-inside-control-row:first-of-type {
-	border-top: 1px solid #dcdcde;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 #customize-control-changeset_status .customize-control-title {
@@ -306,7 +306,7 @@ body.trashing #publish-settings {
 
 #customize-control-changeset_preview_link input {
 	line-height: 2.85714286; /* 40px */
-	border-top: 1px solid #dcdcde;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 	border-left: none;
 	border-right: none;
 	text-indent: -999px;
@@ -396,8 +396,8 @@ body.trashing #publish-settings {
 	width: 100%;
 	margin-left: -12px;
 	padding: 12px;
-	background: #fff;
-	border-bottom: 1px solid #dcdcde;
+	background: var(--wpds-color-background-surface-neutral-strong);
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 	margin-bottom: 0;
 }
 
@@ -429,8 +429,8 @@ body.trashing #publish-settings {
 }
 
 #customize-controls .customize-info .accordion-section-title {
-	background: #fff;
-	color: #50575e;
+	background: var(--wpds-color-background-surface-neutral-strong);
+	color: var(--wpds-color-foreground-content-neutral);
 	border-left: none;
 	border-right: none;
 	border-bottom: none;
@@ -453,7 +453,7 @@ body.trashing #publish-settings {
 	line-height: 1.9;
 	margin: 0;
 	font-weight: 400;
-	color: #50575e;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 #customize-controls .customize-pane-child .customize-section-title h3,
@@ -487,7 +487,7 @@ body.trashing #publish-settings {
 	cursor: pointer;
 	box-shadow: none;
 	background: transparent;
-	color: #50575e;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 	border: none;
 }
 
@@ -501,11 +501,11 @@ body.trashing #publish-settings {
 #customize-controls .customize-info .customize-section-description,
 #customize-outer-theme-controls .customize-info .customize-section-description,
 #customize-controls .no-widget-areas-rendered-notice {
-	color: #50575e;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 	display: none;
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 	padding: 12px 15px;
-	border-top: 1px solid #dcdcde;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 #customize-controls .customize-info .customize-panel-description.open + .no-widget-areas-rendered-notice {
@@ -549,10 +549,10 @@ body.trashing #publish-settings {
 
 #customize-theme-controls .accordion-section-title,
 #customize-outer-theme-controls .accordion-section-title {
-	color: #50575e;
-	background-color: #fff;
-	border-bottom: 1px solid #dcdcde;
-	border-left: 4px solid #fff;
+	color: var(--wpds-color-foreground-interactive-neutral);
+	background-color: var(--wpds-color-background-surface-neutral-strong);
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
+	border-left: 4px solid var(--wpds-color-background-surface-neutral-strong);
 	transition:
 		0.15s color ease-in-out,
 		0.15s background-color ease-in-out,
@@ -589,16 +589,16 @@ body.trashing #publish-settings {
 }
 
 #customize-controls #customize-theme-controls .customize-themes-panel .accordion-section-title {
-	color: #50575e;
-	background-color: #fff;
-	border-left: 4px solid #fff;
+	color: var(--wpds-color-foreground-interactive-neutral);
+	background-color: var(--wpds-color-background-surface-neutral-strong);
+	border-left: 4px solid var(--wpds-color-background-surface-neutral-strong);
 }
 
 #customize-theme-controls .accordion-section-title::after,
 #customize-outer-theme-controls .accordion-section-title::after {
 	content: "\f345";
 	content: "\f345" / "";
-	color: #a7aaad;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 	pointer-events: none;
 }
 
@@ -609,7 +609,7 @@ body.trashing #publish-settings {
 }
 
 #accordion-section-themes + .control-section {
-	border-top: 1px solid #dcdcde;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .js .control-section:hover .accordion-section-title,
@@ -620,23 +620,23 @@ body.trashing #publish-settings {
 }
 
 #customize-theme-controls .control-section.open {
-	border-bottom: 1px solid #f0f0f1;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral-weak);
 }
 
 #customize-theme-controls .control-section.open .accordion-section-title,
 #customize-outer-theme-controls .control-section.open .accordion-section-title {
-	border-bottom-color: #f0f0f1 !important;
+	border-bottom-color: var(--wpds-color-stroke-surface-neutral-weak) !important;
 }
 
 #customize-theme-controls .control-section:last-of-type.open,
 #customize-theme-controls .control-section:last-of-type > .accordion-section-title {
-	border-bottom-color: #dcdcde;
+	border-bottom-color: var(--wpds-color-stroke-surface-neutral);
 }
 
 #customize-theme-controls .control-panel-content:not(.control-panel-nav_menus) .control-section:nth-child(2),
 #customize-theme-controls .control-panel-nav_menus .control-section-nav_menu,
 #customize-theme-controls .control-section-nav_menu_locations .accordion-section-title {
-	border-top: 1px solid #dcdcde;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 #customize-theme-controls .control-panel-nav_menus .control-section-nav_menu + .control-section-nav_menu {
@@ -758,8 +758,8 @@ body.trashing #publish-settings {
 
 .customize-section-title {
 	margin: -12px -12px 0;
-	border-bottom: 1px solid #dcdcde;
-	background: #fff;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
+	background: var(--wpds-color-background-surface-neutral-strong);
 }
 
 div.customize-section-description {
@@ -779,7 +779,7 @@ div.customize-section-description p:last-child {
 }
 
 #customize-theme-controls .customize-themes-panel h3.customize-section-title:first-child {
-	border-bottom: 1px solid #dcdcde;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 	padding: 12px;
 }
 
@@ -793,7 +793,7 @@ h3.customize-section-title {
 	margin: 0;
 	/* stylelint-disable-next-line declaration-property-unit-allowed-list -- Can't be unitless because of backward compatibility reasons. */
 	line-height: 21px;
-	color: #50575e;
+	color: var(--wpds-color-foreground-content-neutral);
 }
 
 .accordion-sub-container.control-panel-content {
@@ -822,7 +822,7 @@ h3.customize-section-title {
 	background: var(--wpds-color-background-surface-neutral-weak);
 	border: none;
 	border-top: 4px solid var(--wpds-color-background-surface-neutral-weak);
-	border-right: 1px solid #dcdcde;
+	border-right: 1px solid var(--wpds-color-stroke-surface-neutral);
 	color: #3c434a;
 	text-align: left;
 	cursor: pointer;
@@ -846,10 +846,10 @@ h3.customize-section-title {
 	height: 71px;
 	padding: 0 24px 0 0;
 	margin: 0;
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 	border: none;
-	border-right: 1px solid #dcdcde;
-	border-left: 4px solid #fff;
+	border-right: 1px solid var(--wpds-color-stroke-surface-neutral);
+	border-left: 4px solid var(--wpds-color-background-surface-neutral-strong);
 	box-shadow: none;
 	cursor: pointer;
 	transition:
@@ -877,9 +877,9 @@ h3.customize-section-title {
 
 #customize-controls .panel-meta.customize-info .accordion-section-title:hover,
 #customize-controls .cannot-expand:hover .accordion-section-title {
-	background: #fff;
-	color: #50575e;
-	border-left-color: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
+	color: var(--wpds-color-foreground-content-neutral);
+	border-left-color: var(--wpds-color-background-surface-neutral-strong);
 }
 
 .customize-controls-close:focus,
@@ -1162,7 +1162,7 @@ p.customize-section-description {
 }
 
 .customize-control-dropdown-pages .new-content-item .create-item-input.invalid {
-	border: 1px solid #d63638;
+	border: 1px solid var(--wpds-color-stroke-interactive-error);
 }
 
 .customize-control-dropdown-pages .add-new-toggle {
@@ -1183,7 +1183,7 @@ p.customize-section-description {
 
 .wp-full-overlay-sidebar {
 	background: var(--wpds-color-background-surface-neutral-weak);
-	border-right: 1px solid #dcdcde;
+	border-right: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 /**
@@ -1775,10 +1775,10 @@ p.customize-section-description {
 #customize-theme-controls .control-panel-themes > .accordion-section-title:hover, /* Not a focusable element. */
 #customize-theme-controls .control-panel-themes > .accordion-section-title {
 	cursor: default;
-	background: #fff;
-	color: #50575e;
-	border-top: 1px solid #dcdcde;
-	border-bottom: 1px solid #dcdcde;
+	background: var(--wpds-color-background-surface-neutral-strong);
+	color: var(--wpds-color-foreground-content-neutral);
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 	border-left: none;
 	border-right: none;
 	margin: 0 0 15px;
@@ -1942,7 +1942,7 @@ p.customize-section-description {
 	border-top: 0;
 	margin: 0;
 	background: var(--wpds-color-background-surface-neutral-weak);
-	border-bottom: 1px solid #dcdcde;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .filter-drawer .filter-group {
@@ -2002,18 +2002,18 @@ p.customize-section-description {
 	margin: 15px 0 0;
 	/* stylelint-disable-next-line declaration-property-unit-allowed-list -- Legacy UI likely no longer used. */
 	line-height: 16px;
-	border-bottom: 1px solid #dcdcde;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 	color: #50575e;
 }
 
 .control-panel-themes .customize-themes-section-title {
 	width: 100%;
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 	box-shadow: none;
 	outline: none;
 	border-top: none;
-	border-bottom: 1px solid #dcdcde;
-	border-left: 4px solid #fff;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
+	border-left: 4px solid var(--wpds-color-background-surface-neutral-strong);
 	border-right: none;
 	cursor: pointer;
 	padding: 10px 15px;
@@ -2021,12 +2021,12 @@ p.customize-section-description {
 	text-align: left;
 	font-size: 14px;
 	font-weight: 600;
-	color: #50575e;
+	color: var(--wpds-color-foreground-content-neutral);
 	text-shadow: none;
 }
 
 .control-panel-themes #accordion-section-installed_themes {
-	border-top: 1px solid #dcdcde;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .control-panel-themes .theme-section {
@@ -2098,13 +2098,13 @@ p.customize-section-description {
 .customize-control-theme .theme {
 	width: 100%;
 	margin: 0;
-	border: 1px solid #dcdcde;
-	background: #fff;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
+	background: var(--wpds-color-background-surface-neutral-strong);
 }
 
 .customize-control-theme .theme .theme-name,
 .customize-control-theme .theme .theme-actions {
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 	border: none;
 }
 
@@ -2180,7 +2180,7 @@ p.customize-section-description {
 	z-index: 10;
 	padding: 6px 25px;
 	box-sizing: border-box;
-	border-bottom: 1px solid #dcdcde;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .customize-preview-header.themes-filter-bar,
@@ -2349,7 +2349,7 @@ p.customize-section-description {
 		z-index: 10;
 		text-align: left;
 		text-shadow: none;
-		border-bottom: 1px solid #dcdcde;
+		border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 		border-left: 4px solid transparent;
 		margin: 0;
 		padding: 0;
@@ -2365,7 +2365,7 @@ p.customize-section-description {
 		display: block;
 		line-height: 2.3;
 		padding: 0 8px;
-		border-right: 1px solid #dcdcde;
+		border-right: 1px solid var(--wpds-color-stroke-surface-neutral);
 	}
 
 	.wp-customizer .showing-themes .control-panel-themes .customize-themes-mobile-back:hover,
@@ -2439,7 +2439,7 @@ p.customize-section-description {
 	text-align: right; /* Because there're only one or two actions, match the UI pattern of media modals and right-align the action. */
 	padding: 10px 25px 5px;
 	background: var(--wpds-color-background-surface-neutral-weak);
-	border-top: 1px solid #dcdcde;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .wp-customizer .theme-overlay .theme-actions .theme-install.preview {
@@ -2499,7 +2499,7 @@ p.customize-section-description {
 body.cheatin {
 	font-size: medium;
 	height: auto;
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 	border: 1px solid #c3c4c7;
 	margin: 50px auto 2em;
 	padding: 1em 2em;
@@ -2509,9 +2509,9 @@ body.cheatin {
 }
 
 body.cheatin h1 {
-	border-bottom: 1px solid #dcdcde;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 	clear: both;
-	color: #50575e;
+	color: var(--wpds-color-foreground-content-neutral);
 	font-size: 24px;
 	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
 	margin: 30px 0 0;
@@ -2597,7 +2597,7 @@ body.cheatin p {
 	display: block;
 	width: 33px; /* was 42px for mobile */
 	height: 43px;
-	color: #8c8f94;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 	text-indent: -9999px;
 	cursor: pointer;
 	outline: none;
@@ -2630,7 +2630,7 @@ body.cheatin p {
 .widget-reorder-nav span:focus,
 .menu-item-reorder-nav button:hover,
 .menu-item-reorder-nav button:focus {
-	color: #1d2327;
+	color: var(--wpds-color-foreground-interactive-neutral-weak-active);
 	background: #f0f0f1;
 }
 
@@ -2699,7 +2699,7 @@ body.adding-widget .add-new-widget::before,
 	z-index: 4;
 	background: var(--wpds-color-background-surface-neutral-weak);
 	transition: left 0.18s;
-	border-right: 1px solid #dcdcde;
+	border-right: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 #available-widgets .accordion-section-title,
@@ -2733,7 +2733,7 @@ body.adding-widget .add-new-widget::before,
 	overflow: auto;
 	bottom: 0;
 	width: 100%;
-	border-top: 1px solid #dcdcde;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .no-widgets-found #available-widgets-list {
@@ -2778,7 +2778,7 @@ body.adding-widget .add-new-widget::before,
 	height: 30px;
 	line-height: 2.1;
 	text-align: center;
-	color: #646970;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 }
 
 #available-widgets-filter .clear-results,
@@ -2848,7 +2848,7 @@ body.adding-widget .add-new-widget::before,
 	top: 2px;
 	left: 2px;
 	z-index: 1;
-	color: #646970;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 	height: 30px;
 	width: 30px;
 	line-height: 2;
@@ -2879,9 +2879,9 @@ body.adding-widget .add-new-widget::before,
 #available-menu-items .item-tpl {
 	position: relative;
 	padding: 15px 15px 15px 60px;
-	background: #fff;
-	border-bottom: 1px solid #dcdcde;
-	border-left: 4px solid #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
+	border-left: 4px solid var(--wpds-color-background-surface-neutral-strong);
 	transition:
 		0.15s color ease-in-out,
 		0.15s background-color ease-in-out,
@@ -2996,7 +2996,7 @@ body.adding-widget .add-new-widget::before,
 		height: 45px;
 		background: var(--wpds-color-background-surface-neutral-weak);
 		border: 0;
-		border-right: 1px solid #dcdcde;
+		border-right: 1px solid var(--wpds-color-stroke-surface-neutral);
 		border-top: 4px solid var(--wpds-color-background-surface-neutral-weak);
 		color: #50575e;
 		cursor: pointer;
@@ -3089,7 +3089,7 @@ body.adding-widget .add-new-widget::before,
 		padding: 9px 10px 12px 14px;
 		margin: 0;
 		line-height: 1.2;
-		color: #50575e;
+		color: var(--wpds-color-foreground-content-neutral);
 		display: block;
 		overflow: hidden;
 		white-space: nowrap;

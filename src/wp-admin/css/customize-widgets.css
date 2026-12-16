@@ -20,17 +20,17 @@
 
 /* Note: widget-tops are more compact when (max-height: 700px) and (min-width: 981px). */
 .customize-control-widget_form .widget-top {
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 	transition: opacity 0.5s;
 }
 
 .customize-control .widget-action {
-	color: #50575e;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 }
 
 .customize-control .widget-top:hover .widget-action,
 .customize-control .widget-action:focus {
-	color: #1d2327;
+	color: var(--wpds-color-foreground-interactive-neutral-weak-active);
 }
 
 .customize-control-widget_form:not(.widget-rendered) .widget-top {
@@ -65,7 +65,7 @@
 	position: fixed;
 	left: 299px;
 	top: 25%;
-	border: 1px solid #dcdcde;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 	overflow: auto;
 }
 
@@ -138,7 +138,7 @@
 
 #customize-theme-controls .move-widget-area {
 	display: none;
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 	border: 1px solid #c3c4c7;
 	border-top: none;
 	cursor: auto;
@@ -164,7 +164,7 @@
 	position: relative;
 	margin: 0;
 	padding: 13px 15px 15px 42px;
-	color: #50575e;
+	color: var(--wpds-color-foreground-content-neutral);
 	border-top: 1px solid #c3c4c7;
 	cursor: pointer;
 	-webkit-user-select: none;
@@ -265,7 +265,7 @@
 
 #available-widgets .widget .widget-description {
 	padding: 0;
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 @media (prefers-reduced-motion: no-preference) {

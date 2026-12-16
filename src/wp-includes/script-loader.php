@@ -1609,7 +1609,7 @@ function wp_default_styles( $styles ) {
 	$styles->add( 'edit', "/wp-admin/css/edit$suffix.css", array( 'wp-theme' ) );
 	$styles->add( 'revisions', "/wp-admin/css/revisions$suffix.css", array( 'wp-theme' ) );
 	$styles->add( 'media', "/wp-admin/css/media$suffix.css", array( 'wp-theme' ) );
-	$styles->add( 'themes', "/wp-admin/css/themes$suffix.css" );
+	$styles->add( 'themes', "/wp-admin/css/themes$suffix.css", array( 'wp-theme' ) );
 	$styles->add( 'about', "/wp-admin/css/about$suffix.css", array( 'wp-theme' ) );
 	$styles->add( 'nav-menus', "/wp-admin/css/nav-menus$suffix.css", array( 'wp-theme' ) );
 	$styles->add( 'widgets', "/wp-admin/css/widgets$suffix.css", array( 'wp-pointer', 'wp-theme' ) );
@@ -1628,9 +1628,9 @@ function wp_default_styles( $styles ) {
 	$styles->add( 'login', "/wp-admin/css/login$suffix.css", array( 'wp-theme', 'dashicons', 'buttons', 'forms', 'l10n', 'wp-base-styles', 'wp-tooltip' ) );
 	$styles->add( 'install', "/wp-admin/css/install$suffix.css", array( 'dashicons', 'buttons', 'forms', 'l10n', 'wp-base-styles', 'wp-theme' ) );
 	$styles->add( 'wp-color-picker', "/wp-admin/css/color-picker$suffix.css", array( 'wp-theme' ) );
-	$styles->add( 'customize-controls', "/wp-admin/css/customize-controls$suffix.css", array( 'wp-admin', 'colors', 'imgareaselect' ) );
-	$styles->add( 'customize-widgets', "/wp-admin/css/customize-widgets$suffix.css", array( 'wp-admin', 'colors' ) );
-	$styles->add( 'customize-nav-menus', "/wp-admin/css/customize-nav-menus$suffix.css", array( 'wp-admin', 'colors' ) );
+	$styles->add( 'customize-controls', "/wp-admin/css/customize-controls$suffix.css", array( 'wp-admin', 'colors', 'imgareaselect', 'wp-theme' ) );
+	$styles->add( 'customize-widgets', "/wp-admin/css/customize-widgets$suffix.css", array( 'wp-admin', 'colors', 'wp-theme' ) );
+	$styles->add( 'customize-nav-menus', "/wp-admin/css/customize-nav-menus$suffix.css", array( 'wp-admin', 'colors', 'wp-theme' ) );
 
 	// Common dependencies.
 	$styles->add( 'buttons', "/wp-includes/css/buttons$suffix.css" );
