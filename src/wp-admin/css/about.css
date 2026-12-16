@@ -999,7 +999,7 @@
 	border: 0;
 	height: 0;
 	margin: 3em 0 0;
-	border-top: 1px solid rgba(0, 0, 0, 0.1);
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .about-wrap img {
@@ -1060,7 +1060,7 @@
 .about-wrap h1 {
 	margin: 0.2em 200px 0 0;
 	padding: 0;
-	color: #32373c;
+	color: var(--wpds-color-foreground-content-neutral);
 	line-height: 1.2;
 	font-size: 2.8em;
 	font-weight: 400;
@@ -1082,7 +1082,7 @@
 
 .about-wrap h4 {
 	font-size: 16px;
-	color: #23282d;
+	color: var(--wpds-color-foreground-content-neutral);
 }
 
 .about-wrap p {
@@ -1113,7 +1113,7 @@
 
 .about-wrap .about-text {
 	margin: 1em 200px 1em 0;
-	color: #555d66;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 /**
@@ -1242,7 +1242,7 @@
 
 .about-wrap .point-releases {
 	margin-top: 5px;
-	border-bottom: 1px solid #ddd;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .about-wrap .changelog {

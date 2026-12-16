@@ -1594,12 +1594,12 @@ function wp_default_styles( $styles ) {
 	$suffix = wp_scripts_get_suffix();
 
 	// Admin CSS.
-	$styles->add( 'wp-tooltip', "/wp-admin/css/wp-tooltip$suffix.css", array( 'dashicons' ) );
+	$styles->add( 'wp-tooltip', "/wp-admin/css/wp-tooltip$suffix.css", array( 'dashicons', 'wp-theme' ) );
 	/*
 	 * common.css paints from design system tokens, which the wp-theme stylesheet
-	 * defines. The dependency is declared per stylesheet rather
-	 * than on the wp-admin bundle so that the tokens also load on screens that
-	 * enqueue common.css on its own.
+	 * defines. The dependency is declared per stylesheet rather than on the
+	 * wp-admin bundle so that the tokens also load on screens that enqueue
+	 * common.css on its own.
 	 */
 	$styles->add( 'common', "/wp-admin/css/common$suffix.css", array( 'wp-theme' ) );
 	$styles->add( 'forms', "/wp-admin/css/forms$suffix.css", array( 'wp-theme' ) );
@@ -1610,24 +1610,24 @@ function wp_default_styles( $styles ) {
 	$styles->add( 'revisions', "/wp-admin/css/revisions$suffix.css" );
 	$styles->add( 'media', "/wp-admin/css/media$suffix.css" );
 	$styles->add( 'themes', "/wp-admin/css/themes$suffix.css" );
-	$styles->add( 'about', "/wp-admin/css/about$suffix.css" );
+	$styles->add( 'about', "/wp-admin/css/about$suffix.css", array( 'wp-theme' ) );
 	$styles->add( 'nav-menus', "/wp-admin/css/nav-menus$suffix.css" );
 	$styles->add( 'widgets', "/wp-admin/css/widgets$suffix.css", array( 'wp-pointer' ) );
 	$styles->add( 'site-icon', "/wp-admin/css/site-icon$suffix.css" );
 	$styles->add( 'l10n', "/wp-admin/css/l10n$suffix.css" );
-	$styles->add( 'code-editor', "/wp-admin/css/code-editor$suffix.css", array( 'wp-codemirror' ) );
+	$styles->add( 'code-editor', "/wp-admin/css/code-editor$suffix.css", array( 'wp-codemirror', 'wp-theme' ) );
 	$styles->add( 'site-health', "/wp-admin/css/site-health$suffix.css" );
 
 	$styles->add( 'wp-admin', false, array( 'dashicons', 'common', 'forms', 'admin-menu', 'dashboard', 'list-tables', 'edit', 'revisions', 'media', 'themes', 'about', 'nav-menus', 'widgets', 'site-icon', 'l10n', 'wp-base-styles', 'wp-tooltip' ) );
 
 	/*
-	 * The login screen paints its messages from design system tokens, which the
-	 * wp-theme stylesheet defines. It does not load common.css, so the dependency
+	 * The login screen paints from design system tokens, which the wp-theme
+	 * stylesheet defines. It does not load common.css, so the dependency
 	 * is declared here as well.
 	 */
 	$styles->add( 'login', "/wp-admin/css/login$suffix.css", array( 'wp-theme', 'dashicons', 'buttons', 'forms', 'l10n', 'wp-base-styles', 'wp-tooltip' ) );
-	$styles->add( 'install', "/wp-admin/css/install$suffix.css", array( 'dashicons', 'buttons', 'forms', 'l10n', 'wp-base-styles' ) );
-	$styles->add( 'wp-color-picker', "/wp-admin/css/color-picker$suffix.css" );
+	$styles->add( 'install', "/wp-admin/css/install$suffix.css", array( 'dashicons', 'buttons', 'forms', 'l10n', 'wp-base-styles', 'wp-theme' ) );
+	$styles->add( 'wp-color-picker', "/wp-admin/css/color-picker$suffix.css", array( 'wp-theme' ) );
 	$styles->add( 'customize-controls', "/wp-admin/css/customize-controls$suffix.css", array( 'wp-admin', 'colors', 'imgareaselect' ) );
 	$styles->add( 'customize-widgets', "/wp-admin/css/customize-widgets$suffix.css", array( 'wp-admin', 'colors' ) );
 	$styles->add( 'customize-nav-menus', "/wp-admin/css/customize-nav-menus$suffix.css", array( 'wp-admin', 'colors' ) );

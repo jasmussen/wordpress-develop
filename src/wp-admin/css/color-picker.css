@@ -86,7 +86,7 @@
 
 .wp-picker-container .iris-picker {
 	border-radius: 0;
-	border-color: #dcdcde;
+	border-color: var(--wpds-color-stroke-surface-neutral);
 	margin-top: 6px;
 }
 
@@ -101,16 +101,16 @@
 }
 
 .wp-color-picker::-webkit-input-placeholder {
-	color: #646970;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 }
 
 .wp-color-picker::-moz-placeholder {
-	color: #646970;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 }
 
 .wp-picker-container input[type="text"].iris-error {
 	background-color: #fcf0f1;
-	border-color: #d63638;
+	border-color: var(--wpds-color-stroke-interactive-error);
 	color: #000;
 }
 

@@ -72,5 +72,5 @@
 }
 
 .wrap .CodeMirror .CodeMirror-linenumber {
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
