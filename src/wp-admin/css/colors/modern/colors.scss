@@ -12,5 +12,18 @@ $highlight-color: #3858e9;
 	$link: $highlight-color,
 	$link-focus: color.adjust($highlight-color, $lightness: -10%),
 
-	$custom-welcome-panel: "false"
+	$custom-welcome-panel: "false",
+
+	// Neutral chrome reads design system tokens, so it follows the theme. The menu and
+	// toolbar are a resting dark surface; submenus and toolbar dropdowns are its open state.
+	// Values derived from the menu colour are given explicitly, because Sass colour
+	// functions cannot take a custom property.
+	$menu-background: var(--wpds-color-background-interactive-neutral-strong),
+	$menu-submenu-background: var(--wpds-color-background-interactive-neutral-strong-active),
+	$menu-submenu-background-alt: var(--wpds-color-background-interactive-neutral-strong),
+	$menu-text: var(--wpds-color-foreground-interactive-neutral-strong),
+	$menu-submenu-text: var(--wpds-color-foreground-interactive-neutral-strong),
+	$icon-color: var(--wpds-color-foreground-interactive-neutral-strong),
+	$adminbar-avatar-frame: color.adjust(#1e1e1e, $lightness: 7%),
+	$adminbar-input-background: color.adjust(#1e1e1e, $lightness: 7%)
 );
