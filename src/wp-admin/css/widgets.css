@@ -52,7 +52,7 @@
 .in-widget-title,
 #widgets-right a.widget-control-edit,
 #available-widgets .widget-description {
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 .deleting .widget-title,
@@ -357,12 +357,12 @@
 	padding: 0 0 15px;
 	margin: 0;
 	font-style: normal;
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 .widget-holder .description,
 .inactive-sidebar .description {
-	color: #50575e;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 #widgets-right .widgets-holder-wrap .description {
@@ -541,7 +541,7 @@ div#widgets-right .closed .widgets-sortables {
 
 .widgets_access #widgets-left .widget .widget-top:hover,
 .widgets_access #widgets-right .widget .widget-top:hover {
-	border-color: #dcdcde;
+	border-color: var(--wpds-color-stroke-surface-neutral);
 }
 
 #available-widgets .widget-control-edit .edit,
@@ -614,7 +614,7 @@ div#widgets-right .closed .widgets-sortables {
 }
 
 .widget-inside {
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 }
 
 .widget-inside select {
@@ -628,7 +628,7 @@ div#widgets-right .closed .widgets-sortables {
 	padding-left: 15px;
 	font-size: 12px;
 	line-height: 1;
-	color: #000;
+	color: var(--wpds-color-foreground-content-neutral);
 }
 
 .js #removing-widget {
@@ -699,7 +699,7 @@ div#widgets-right .widget-top:hover,
 
 .widgets-chooser li {
 	border-bottom: 1px solid #c3c4c7;
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 	margin: 0;
 	position: relative;
 }

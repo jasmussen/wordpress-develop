@@ -85,7 +85,7 @@ ul.add-menu-item-tabs li {
 }
 
 .is-submenu {
-	color: #50575e; /* #fafafa background */
+	color: var(--wpds-color-foreground-content-neutral-weak); /* #fafafa background */
 	font-style: italic;
 	font-weight: 400;
 	margin-left: 4px;
@@ -95,7 +95,7 @@ ul.add-menu-item-tabs li {
 	margin-top: 23px;
 	padding: 10px;
 	overflow: hidden;
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 }
 
 .manage-menus .selected-menu,
@@ -213,7 +213,7 @@ input.bulk-select-switcher:focus + .bulk-select-button-label {
 }
 
 .menu-settings {
-	border-top: 1px solid #f0f0f1;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral-weak);
 	margin-top: 2em;
 }
 
@@ -249,7 +249,7 @@ input.bulk-select-switcher:focus + .bulk-select-button-label {
 }
 
 .theme-location-set {
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 	font-size: 11px;
 }
 
@@ -277,8 +277,8 @@ input.bulk-select-switcher:focus + .bulk-select-button-label {
 .nav-menus-php #post-body {
 	padding: 0 10px;
 	border-top: 1px solid #fff;
-	border-bottom: 1px solid #dcdcde;
-	background: #fff;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
+	background: var(--wpds-color-background-surface-neutral-strong);
 }
 
 #nav-menu-header,
@@ -288,7 +288,7 @@ input.bulk-select-switcher:focus + .bulk-select-button-label {
 }
 
 #nav-menu-header {
-	border-bottom: 1px solid #dcdcde;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 	margin-bottom: 0;
 }
 
@@ -560,7 +560,7 @@ input.bulk-select-switcher:focus + .bulk-select-button-label {
 }
 
 .menu-item-bar .menu-item-handle {
-	border: 1px solid #dcdcde;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 	position: relative;
 	padding: 10px 15px;
 	height: auto;
@@ -612,7 +612,7 @@ input.bulk-select-switcher:focus + .bulk-select-button-label {
 }
 
 .menu-item-handle .menu-item-title.no-title {
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 /* Sortables */
@@ -784,7 +784,7 @@ body.menu-max-depth-11 {
 .item-type {
 	display: inline-block;
 	padding: 12px 16px;
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 	font-size: 12px;
 	line-height: 1.5;
 }
@@ -922,8 +922,8 @@ body.menu-max-depth-11 {
 	display: block;
 	margin: 0 0 15px;
 	padding: 3px 5px 5px;
-	border: 1px solid #dcdcde;
-	color: #646970;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
+	color: var(--wpds-color-foreground-content-neutral-weak);
 	font-size: 12px;
 }
 
@@ -1111,7 +1111,7 @@ body.menu-max-depth-11 {
 			position: sticky;
 			bottom: 0;
 			z-index: 10;
-			box-shadow: 0 -1px 0 0 #ddd;
+			box-shadow: 0 -1px 0 0 var(--wpds-color-stroke-surface-neutral);
 		}
 
 		/* stylelint-disable-next-line selector-id-pattern -- This ID selector uses a single underscore but cannot be changed because of backward compatibility reasons. */

@@ -22,7 +22,7 @@
 	position: fixed;
 	top: 0;
 	height: 82px;
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
@@ -106,7 +106,7 @@ body.folded .revisions .loading-indicator {
 
 .revisions-meta {
 	margin-top: 20px;
-	background-color: #fff;
+	background-color: var(--wpds-color-background-surface-neutral-strong);
 	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 	overflow: hidden;
 }
@@ -128,7 +128,7 @@ body.folded .revisions .loading-indicator {
 }
 
 .revisions-controls .author-card .date {
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 .revisions-controls .author-card.autosave {
@@ -169,7 +169,7 @@ body.folded .revisions .loading-indicator {
 
 .revisions-diff {
 	padding: 15px;
-	background-color: #fff;
+	background-color: var(--wpds-color-background-surface-neutral-strong);
 	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
@@ -376,8 +376,8 @@ table.diff .diff-addedline ins {
 
 .revisions-tooltip,
 .revisions-tooltip-arrow > span {
-	border: 1px solid #dcdcde;
-	background-color: #fff;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
+	background-color: var(--wpds-color-background-surface-neutral-strong);
 }
 
 .arrow {
@@ -400,7 +400,7 @@ table.diff .diff-addedline ins {
 	height: 25px;
 	transform: rotate(45deg);
 	z-index: 9999;
-	background-color: #fff;
+	background-color: var(--wpds-color-background-surface-neutral-strong);
 	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
@@ -478,7 +478,7 @@ div.revisions-controls > .wp-slider > .ui-slider-handle {
 	position: absolute;
 	top: 2px;
 	left: 2px;
-	color: #50575e;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 	content: "\f229";
 	content: "\f229" / "";
 	font: 400 18px/1 dashicons;
@@ -488,7 +488,7 @@ div.revisions-controls > .wp-slider > .ui-slider-handle {
 
 .wp-slider .ui-slider-handle:hover::before,
 .wp-slider .ui-slider-handle.ui-state-hover::before {
-	color: #1d2327;
+	color: var(--wpds-color-foreground-interactive-neutral-weak-active);
 }
 
 .wp-slider .ui-slider-handle.from-handle::before,

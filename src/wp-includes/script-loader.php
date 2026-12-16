@@ -1607,16 +1607,16 @@ function wp_default_styles( $styles ) {
 	$styles->add( 'dashboard', "/wp-admin/css/dashboard$suffix.css", array( 'wp-theme' ) );
 	$styles->add( 'list-tables', "/wp-admin/css/list-tables$suffix.css", array( 'wp-theme' ) );
 	$styles->add( 'edit', "/wp-admin/css/edit$suffix.css", array( 'wp-theme' ) );
-	$styles->add( 'revisions', "/wp-admin/css/revisions$suffix.css" );
-	$styles->add( 'media', "/wp-admin/css/media$suffix.css" );
+	$styles->add( 'revisions', "/wp-admin/css/revisions$suffix.css", array( 'wp-theme' ) );
+	$styles->add( 'media', "/wp-admin/css/media$suffix.css", array( 'wp-theme' ) );
 	$styles->add( 'themes', "/wp-admin/css/themes$suffix.css" );
 	$styles->add( 'about', "/wp-admin/css/about$suffix.css", array( 'wp-theme' ) );
-	$styles->add( 'nav-menus', "/wp-admin/css/nav-menus$suffix.css" );
-	$styles->add( 'widgets', "/wp-admin/css/widgets$suffix.css", array( 'wp-pointer' ) );
+	$styles->add( 'nav-menus', "/wp-admin/css/nav-menus$suffix.css", array( 'wp-theme' ) );
+	$styles->add( 'widgets', "/wp-admin/css/widgets$suffix.css", array( 'wp-pointer', 'wp-theme' ) );
 	$styles->add( 'site-icon', "/wp-admin/css/site-icon$suffix.css" );
 	$styles->add( 'l10n', "/wp-admin/css/l10n$suffix.css" );
 	$styles->add( 'code-editor', "/wp-admin/css/code-editor$suffix.css", array( 'wp-codemirror', 'wp-theme' ) );
-	$styles->add( 'site-health', "/wp-admin/css/site-health$suffix.css" );
+	$styles->add( 'site-health', "/wp-admin/css/site-health$suffix.css", array( 'wp-theme' ) );
 
 	$styles->add( 'wp-admin', false, array( 'dashicons', 'common', 'forms', 'admin-menu', 'dashboard', 'list-tables', 'edit', 'revisions', 'media', 'themes', 'about', 'nav-menus', 'widgets', 'site-icon', 'l10n', 'wp-base-styles', 'wp-tooltip' ) );
 

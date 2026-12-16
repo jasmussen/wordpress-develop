@@ -4,7 +4,7 @@
 .media-item .describe {
 	border-collapse: collapse;
 	width: 100%;
-	border-top: 1px solid #dcdcde;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 	clear: both;
 	cursor: default;
 }
@@ -153,7 +153,7 @@
 	margin-bottom: 1px;
 	position: relative;
 	width: 100%;
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 }
 
 .media-upload-form .media-item,
@@ -254,7 +254,7 @@
  * Media Library
  */
 .find-box {
-	background-color: #fff;
+	background-color: var(--wpds-color-background-surface-neutral-strong);
 	box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
 	width: 600px;
 	overflow: hidden;
@@ -267,8 +267,8 @@
 }
 
 .find-box-head {
-	background: #fff;
-	border-bottom: 1px solid #dcdcde;
+	background: var(--wpds-color-background-surface-neutral-strong);
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 	height: 36px;
 	font-size: 18px;
 	font-weight: 600;
@@ -283,7 +283,7 @@
 .find-box-inside {
 	overflow: auto;
 	padding: 16px;
-	background-color: #fff;
+	background-color: var(--wpds-color-background-surface-neutral-strong);
 	position: absolute;
 	top: 37px;
 	bottom: 45px;
@@ -334,7 +334,7 @@
 	cursor: pointer;
 	text-align: center;
 	background: none;
-	color: #646970;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 }
 
 #find-posts-close:hover,
@@ -360,8 +360,8 @@
 
 .find-box-buttons {
 	padding: 8px 16px;
-	background: #fff;
-	border-top: 1px solid #dcdcde;
+	background: var(--wpds-color-background-surface-neutral-strong);
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 	position: absolute;
 	bottom: 0;
 	left: 0;
@@ -640,7 +640,7 @@ border color while dragging a file over the uploader drop area */
 }
 
 .media-frame.mode-grid .attachments-browser .no-media {
-	color: #646970; /* same as no plugins and no themes */
+	color: var(--wpds-color-foreground-content-neutral-weak); /* same as no plugins and no themes */
 	font-size: 18px;
 	font-style: normal;
 	margin: 0;
@@ -672,7 +672,7 @@ border color while dragging a file over the uploader drop area */
 .edit-attachment-frame .edit-media-header .left,
 .edit-attachment-frame .edit-media-header .right {
 	cursor: pointer;
-	color: #50575e;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 	background-color: transparent;
 	height: 50px;
 	width: 50px;
@@ -680,7 +680,7 @@ border color while dragging a file over the uploader drop area */
 	position: absolute;
 	text-align: center;
 	border: 0;
-	border-left: 1px solid #dcdcde;
+	border-left: 1px solid var(--wpds-color-stroke-surface-neutral);
 	transition: color 0.1s ease-in-out, background 0.1s ease-in-out;
 }
 
@@ -717,7 +717,7 @@ border color while dragging a file over the uploader drop area */
 .edit-attachment-frame .edit-media-header .right:focus {
 	background: #dcdcde;
 	border-color: #c3c4c7;
-	color: #000;
+	color: var(--wpds-color-foreground-interactive-neutral-weak-active);
 	outline: none;
 	box-shadow: none;
 }
@@ -732,7 +732,7 @@ border color while dragging a file over the uploader drop area */
 
 .upload-php .media-modal-close:focus .media-modal-icon::before,
 .upload-php .media-modal-close:hover .media-modal-icon::before {
-	color: #000;
+	color: var(--wpds-color-foreground-interactive-neutral-weak-active);
 }
 
 .edit-attachment-frame .edit-media-header .left::before {
@@ -748,7 +748,7 @@ border color while dragging a file over the uploader drop area */
 .edit-attachment-frame .edit-media-header [aria-disabled="true"],
 .edit-attachment-frame .edit-media-header [aria-disabled="true"]:hover,
 .edit-attachment-frame .edit-media-header [aria-disabled="true"]:focus {
-	color: #c3c4c7;
+	color: var(--wpds-color-foreground-interactive-neutral-disabled);
 	background: inherit;
 	cursor: default;
 }
@@ -824,7 +824,7 @@ border color while dragging a file over the uploader drop area */
 	height: 100%;
 	box-shadow: inset 0 4px 4px -4px rgba(0, 0, 0, 0.1);
 	border-bottom: 0;
-	border-left: 1px solid #dcdcde;
+	border-left: 1px solid var(--wpds-color-stroke-surface-neutral);
 	background: #f6f7f7;
 }
 
@@ -835,12 +835,12 @@ border color while dragging a file over the uploader drop area */
 	float: none;
 	margin-bottom: 15px;
 	padding-bottom: 15px;
-	border-bottom: 1px solid #dcdcde;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .edit-attachment-frame .attachment-info .filename {
 	font-weight: 400;
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 .edit-attachment-frame .attachment-info .thumbnail {
@@ -868,7 +868,7 @@ border color while dragging a file over the uploader drop area */
 }
 
 .copy-to-clipboard-container .success {
-	color: #007017;
+	color: var(--wpds-color-foreground-content-success-weak);
 	margin-left: 8px;
 }
 
@@ -999,7 +999,7 @@ border color while dragging a file over the uploader drop area */
 .image-editor .disabled {
 	/* WCAG 1.4.3 Text or images of text that are part of an inactive user
 	   interface component ... have no contrast requirement. */
-	color: #a7aaad;
+	color: var(--wpds-color-foreground-interactive-neutral-disabled);
 }
 
 .A1B1 {
@@ -1136,7 +1136,7 @@ border color while dragging a file over the uploader drop area */
 
 #poststuff .imgedit-group-top .button-link {
 	text-decoration: none;
-	color: #1d2327;
+	color: var(--wpds-color-foreground-content-neutral);
 }
 
 .imgedit-applyto .imgedit-label {
@@ -1160,7 +1160,7 @@ border color while dragging a file over the uploader drop area */
 .imgedit-popup-menu {
 	width: calc(100% - 20px);
 	position: absolute;
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 	padding: 10px;
 	box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
 }
@@ -1264,7 +1264,7 @@ span.imgedit-scale-warn {
 	width: 7px;
 	text-align: center;
 	font-size: 13px;
-	color: #3c434a;
+	color: var(--wpds-color-foreground-content-neutral);
 }
 
 .image-editor .imgedit-scale-button-wrapper {
