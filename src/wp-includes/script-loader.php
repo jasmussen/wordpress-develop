@@ -1589,7 +1589,7 @@ function wp_default_styles( $styles ) {
 	}
 
 	// Register a stylesheet for the selected admin color scheme.
-	$styles->add( 'colors', true, array( 'wp-admin', 'buttons' ) );
+	$styles->add( 'colors', true, array( 'wp-admin', 'buttons', 'wp-theme' ) );
 
 	$suffix = wp_scripts_get_suffix();
 

@@ -92,7 +92,7 @@
 	overflow: hidden;
 	z-index: 8;
 	padding: 10px;
-	background: #f0f0f1;
+	background: var(--wpds-color-background-surface-neutral-weak);
 	border: 1px solid #8c8f94;
 	border-top: none;
 }

@@ -100,7 +100,7 @@ body:not(.ready) #customize-save-button-wrapper .save {
 	width: 100%;
 	margin: 0;
 	z-index: -1;
-	background: #f0f0f1;
+	background: var(--wpds-color-background-surface-neutral-weak);
 	transition: left 0.18s;
 	border-right: 1px solid #dcdcde;
 	border-left: 1px solid #dcdcde;
@@ -202,7 +202,7 @@ body.trashing #publish-settings {
 }
 
 .outer-section-open #customize-controls .wp-full-overlay-sidebar-content {
-	background: #f0f0f1;
+	background: var(--wpds-color-background-surface-neutral-weak);
 }
 
 #customize-controls .customize-info {
@@ -819,9 +819,9 @@ h3.customize-section-title {
 	width: 45px;
 	height: 41px;
 	padding: 0 2px 0 0;
-	background: #f0f0f1;
+	background: var(--wpds-color-background-surface-neutral-weak);
 	border: none;
-	border-top: 4px solid #f0f0f1;
+	border-top: 4px solid var(--wpds-color-background-surface-neutral-weak);
 	border-right: 1px solid #dcdcde;
 	color: #3c434a;
 	text-align: left;
@@ -928,7 +928,7 @@ h3.customize-section-title {
 }
 
 .wp-full-overlay-sidebar .wp-full-overlay-header {
-	background-color: #f0f0f1;
+	background-color: var(--wpds-color-background-surface-neutral-weak);
 	transition: padding ease-in-out 0.18s;
 }
 
@@ -1105,7 +1105,7 @@ p.customize-section-description {
 	position: absolute;
 	bottom: 0;
 	z-index: 10;
-	background: #f0f0f1;
+	background: var(--wpds-color-background-surface-neutral-weak);
 }
 
 .customize-control-dropdown-pages .new-content-item-wrapper {
@@ -1182,7 +1182,7 @@ p.customize-section-description {
 }
 
 .wp-full-overlay-sidebar {
-	background: #f0f0f1;
+	background: var(--wpds-color-background-surface-neutral-weak);
 	border-right: 1px solid #dcdcde;
 }
 
@@ -1841,7 +1841,7 @@ p.customize-section-description {
 	overflow-y: scroll;
 	width: calc(100% - 300px);
 	height: calc(100% - 96px);
-	background: #f0f0f1;
+	background: var(--wpds-color-background-surface-neutral-weak);
 	z-index: 20;
 }
 
@@ -1884,7 +1884,7 @@ p.customize-section-description {
 }
 
 .wp-full-overlay.in-themes-panel {
-	background: #f0f0f1; /* Prevents a black flash when fading in the panel */
+	background: var(--wpds-color-background-surface-neutral-weak); /* Prevents a black flash when fading in the panel */
 }
 
 .in-themes-panel #customize-save-button-wrapper,
@@ -1941,7 +1941,7 @@ p.customize-section-description {
 	padding: 25px 0 25px 25px;
 	border-top: 0;
 	margin: 0;
-	background: #f0f0f1;
+	background: var(--wpds-color-background-surface-neutral-weak);
 	border-bottom: 1px solid #dcdcde;
 }
 
@@ -2176,7 +2176,7 @@ p.customize-section-description {
 	left: 300px;
 	width: calc(100% - 300px);
 	height: 46px;
-	background: #f0f0f1;
+	background: var(--wpds-color-background-surface-neutral-weak);
 	z-index: 10;
 	padding: 6px 25px;
 	box-sizing: border-box;
@@ -2339,7 +2339,7 @@ p.customize-section-description {
 		position: fixed;
 		top: 0;
 		left: 0;
-		background: #f0f0f1;
+		background: var(--wpds-color-background-surface-neutral-weak);
 		color: #3c434a;
 		border-radius: 0;
 		box-shadow: none;
@@ -2438,7 +2438,7 @@ p.customize-section-description {
 .wp-customizer .theme-overlay .theme-actions {
 	text-align: right; /* Because there're only one or two actions, match the UI pattern of media modals and right-align the action. */
 	padding: 10px 25px 5px;
-	background: #f0f0f1;
+	background: var(--wpds-color-background-surface-neutral-weak);
 	border-top: 1px solid #dcdcde;
 }
 
@@ -2451,7 +2451,7 @@ p.customize-section-description {
 }
 
 .wp-customizer .theme-header {
-	background: #f0f0f1;
+	background: var(--wpds-color-background-surface-neutral-weak);
 }
 
 .wp-customizer .theme-overlay .theme-header button,
@@ -2697,7 +2697,7 @@ body.adding-widget .add-new-widget::before,
 	width: 300px;
 	margin: 0;
 	z-index: 4;
-	background: #f0f0f1;
+	background: var(--wpds-color-background-surface-neutral-weak);
 	transition: left 0.18s;
 	border-right: 1px solid #dcdcde;
 }
@@ -2745,7 +2745,7 @@ body.adding-widget .add-new-widget::before,
 	top: 0;
 	z-index: 1;
 	width: 300px;
-	background: #f0f0f1;
+	background: var(--wpds-color-background-surface-neutral-weak);
 }
 
 /* search field container */
@@ -2994,10 +2994,10 @@ body.adding-widget .add-new-widget::before,
 		padding: 0 12px 4px;
 		margin: 0;
 		height: 45px;
-		background: #f0f0f1;
+		background: var(--wpds-color-background-surface-neutral-weak);
 		border: 0;
 		border-right: 1px solid #dcdcde;
-		border-top: 4px solid #f0f0f1;
+		border-top: 4px solid var(--wpds-color-background-surface-neutral-weak);
 		color: #50575e;
 		cursor: pointer;
 		transition: color 0.1s ease-in-out, background 0.1s ease-in-out;

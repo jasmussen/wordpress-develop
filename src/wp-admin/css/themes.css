@@ -433,7 +433,7 @@ body.js .theme-browser.search-loading {
 	right: 0;
 	top: 0;
 	bottom: 0;
-	background: #f0f0f1;
+	background: var(--wpds-color-background-surface-neutral-weak);
 	background: rgba(240, 240, 241, 0.9);
 	z-index: 10000; /* Over WP Pointers. */
 	min-height: calc(100vh - var(--wp-admin--admin-bar--height, 32px));
@@ -1461,7 +1461,7 @@ body.full-overlay-active {
 	padding: 0;
 	margin: 0;
 	z-index: 10;
-	background: #f0f0f1;
+	background: var(--wpds-color-background-surface-neutral-weak);
 	border-right: none;
 }
 
@@ -1517,7 +1517,7 @@ body.full-overlay-active {
 	top: 0;
 	bottom: 0;
 	height: 100%;
-	background-color: #f0f0f1;
+	background-color: var(--wpds-color-background-surface-neutral-weak);
 }
 
 .wp-full-overlay-sidebar .wp-full-overlay-header {
@@ -1742,7 +1742,7 @@ body.full-overlay-active {
 	width: calc(18% - 1px);
 	height: 45px;
 	border-top: 1px solid #dcdcde;
-	background: #f0f0f1;
+	background: var(--wpds-color-background-surface-neutral-weak);
 }
 
 .wp-full-overlay-footer .devices-wrapper {
@@ -1751,8 +1751,8 @@ body.full-overlay-active {
 
 .wp-full-overlay-footer .devices {
 	position: relative;
-	background: #f0f0f1;
-	box-shadow: -20px 0 10px -5px #f0f0f1;
+	background: var(--wpds-color-background-surface-neutral-weak);
+	box-shadow: -20px 0 10px -5px var(--wpds-color-background-surface-neutral-weak);
 }
 
 .wp-full-overlay-footer .devices button {
@@ -1993,7 +1993,7 @@ body.full-overlay-active {
 }
 
 .theme-install-overlay .wp-full-overlay-sidebar {
-	background: #f0f0f1;
+	background: var(--wpds-color-background-surface-neutral-weak);
 	border-right: 1px solid #dcdcde;
 }
 
@@ -2005,11 +2005,11 @@ body.full-overlay-active {
 
 .theme-install-overlay .wp-full-overlay-main {
 	position: absolute;
-	background-color: #f0f0f1;
+	background-color: var(--wpds-color-background-surface-neutral-weak);
 }
 
 .customize-loading #customize-container {
-	background-color: #f0f0f1;
+	background-color: var(--wpds-color-background-surface-neutral-weak);
 }
 
 #customize-preview.wp-full-overlay-main::before,

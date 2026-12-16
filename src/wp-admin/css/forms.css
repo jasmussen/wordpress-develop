@@ -108,7 +108,7 @@ textarea:focus {
 /* Checkbox and radio use outset focus style */
 input[type="checkbox"]:focus,
 input[type="radio"]:focus {
-	border-color: #1e1e1e;
+	border-color: var(--wpds-color-stroke-interactive-neutral-active);
 	box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--wp-admin-theme-color);
 	/* Only visible in Windows High Contrast mode */
 	outline: 2px solid transparent;
@@ -124,10 +124,10 @@ input[type="url"] {
 
 input[type="checkbox"],
 input[type="radio"] {
-	border: 1px solid #1e1e1e;
+	border: 1px solid var(--wpds-color-stroke-interactive-neutral);
 	border-radius: 2px;
 	background: var(--wpds-color-background-interactive-neutral);
-	color: #1e1e1e;
+	color: var(--wpds-color-foreground-interactive-neutral);
 	clear: none;
 	cursor: pointer;
 	display: inline-block;
