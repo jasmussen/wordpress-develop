@@ -48,9 +48,9 @@ select,
 textarea {
 	box-shadow: 0 0 0 transparent;
 	border-radius: 2px;
-	border: 1px solid #949494;
-	background-color: #fff;
-	color: #1e1e1e;
+	border: 1px solid var(--wpds-color-stroke-interactive-neutral);
+	background-color: var(--wpds-color-background-interactive-neutral);
+	color: var(--wpds-color-foreground-interactive-neutral);
 }
 
 input[type="text"],
@@ -126,7 +126,7 @@ input[type="checkbox"],
 input[type="radio"] {
 	border: 1px solid #1e1e1e;
 	border-radius: 2px;
-	background: #fff;
+	background: var(--wpds-color-background-interactive-neutral);
 	color: #1e1e1e;
 	clear: none;
 	cursor: pointer;
@@ -246,15 +246,15 @@ input.readonly,
 input[readonly],
 textarea.readonly,
 textarea[readonly] {
-	background-color: #f0f0f0;
+	background-color: var(--wpds-color-background-surface-neutral-weak);
 }
 
 ::-webkit-input-placeholder {
-	color: #757575;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 }
 
 ::-moz-placeholder {
-	color: #757575;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 }
 
 .form-invalid .form-required,
@@ -263,7 +263,7 @@ textarea[readonly] {
 .form-invalid.form-required input:focus,
 .form-invalid.form-required select,
 .form-invalid.form-required select:focus {
-	border-color: #d63638 !important;
+	border-color: var(--wpds-color-stroke-interactive-error) !important;
 	box-shadow: 0 0 2px rgba(214, 54, 56, 0.8);
 }
 
@@ -271,7 +271,7 @@ textarea[readonly] {
 	content: "\f534";
 	content: "\f534" / "";
 	font: 400 20px/1 dashicons;
-	color: #d63638;
+	color: var(--wpds-color-foreground-content-error-weak);
 	margin-left: -25px;
 	vertical-align: middle;
 }
@@ -285,13 +285,13 @@ textarea[readonly] {
 	content: "\f534";
 	content: "\f534" / "";
 	font: 400 20px/1 dashicons;
-	color: #d63638;
+	color: var(--wpds-color-foreground-content-error-weak);
 	margin: 0 6px 0 -29px;
 	vertical-align: middle;
 }
 
 .form-input-tip {
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 input:disabled,
@@ -300,10 +300,10 @@ select:disabled,
 select.disabled,
 textarea:disabled,
 textarea.disabled {
-	background: #f0f0f0;
-	border-color: #ccc;
+	background: var(--wpds-color-background-interactive-neutral-disabled);
+	border-color: var(--wpds-color-stroke-interactive-neutral-disabled);
 	box-shadow: none;
-	color: #949494;
+	color: var(--wpds-color-foreground-interactive-neutral-disabled);
 }
 
 input[type="file"]:disabled,
@@ -335,8 +335,8 @@ input[type="radio"].disabled:checked::before {
 .wp-core-ui select {
 	font-size: 14px;
 	line-height: 2.71428571; /* 38px for 40px min-height */
-	color: #1e1e1e;
-	border-color: #949494;
+	color: var(--wpds-color-foreground-interactive-neutral);
+	border-color: var(--wpds-color-stroke-interactive-neutral);
 	box-shadow: none;
 	border-radius: 2px;
 	padding: 0 24px 0 12px;
@@ -344,35 +344,35 @@ input[type="radio"].disabled:checked::before {
 	max-width: 25rem;
 	-webkit-appearance: none;
 	/* The SVG is arrow-down-alt2 from Dashicons. */
-	background: #fff url(data:image/svg+xml;charset=US-ASCII,%3Csvg%20width%3D%2220%22%20height%3D%2220%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M5%206l5%205%205-5%202%201-7%207-7-7%202-1z%22%20fill%3D%22%231e1e1e%22%2F%3E%3C%2Fsvg%3E) no-repeat right 8px top 55%;
+	background: var(--wpds-color-background-interactive-neutral) url(data:image/svg+xml;charset=US-ASCII,%3Csvg%20width%3D%2220%22%20height%3D%2220%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M5%206l5%205%205-5%202%201-7%207-7-7%202-1z%22%20fill%3D%22%231e1e1e%22%2F%3E%3C%2Fsvg%3E) no-repeat right 8px top 55%;
 	background-size: 16px 16px;
 	cursor: pointer;
 	vertical-align: middle;
 }
 
 .wp-core-ui select:hover {
-	color: #1e1e1e;
-	border-color: #1e1e1e;
+	color: var(--wpds-color-foreground-interactive-neutral-active);
+	border-color: var(--wpds-color-stroke-interactive-neutral-active);
 }
 
 .wp-core-ui select:focus {
 	border-color: var(--wp-admin-theme-color);
-	color: #1e1e1e;
+	color: var(--wpds-color-foreground-interactive-neutral);
 	box-shadow: 0 0 0 var(--wp-admin-border-width-focus, 1.5px) var(--wp-admin-theme-color);
 	/* Only visible in Windows High Contrast mode */
 	outline: 2px solid transparent;
 }
 
 .wp-core-ui select:active {
-	border-color: #949494;
+	border-color: var(--wpds-color-stroke-interactive-neutral);
 	box-shadow: none;
 }
 
 .wp-core-ui select.disabled,
 .wp-core-ui select:disabled {
-	color: #a7aaad;
-	border-color: #dcdcde;
-	background-color: #f6f7f7;
+	color: var(--wpds-color-foreground-interactive-neutral-disabled);
+	border-color: var(--wpds-color-stroke-interactive-neutral-disabled);
+	background-color: var(--wpds-color-background-interactive-neutral-disabled);
 	/* The SVG is arrow-down-alt2 from Dashicons. */
 	background-image: url(data:image/svg+xml;charset=US-ASCII,%3Csvg%20width%3D%2220%22%20height%3D%2220%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M5%206l5%205%205-5%202%201-7%207-7-7%202-1z%22%20fill%3D%22%23a0a5aa%22%2F%3E%3C%2Fsvg%3E);
 	box-shadow: none;
@@ -437,7 +437,7 @@ input[type="radio"].disabled:checked::before {
 .wp-core-ui select[multiple] {
 	height: auto;
 	padding-right: 8px;
-	background: #fff;
+	background: var(--wpds-color-background-interactive-neutral);
 }
 
 .submit {
@@ -870,7 +870,7 @@ ul#add-to-blog-users {
 	z-index: 10000;
 	border: 1px solid #4f94d4;
 	box-shadow: 0 1px 2px rgba(79, 148, 212, 0.8);
-	background-color: #fff;
+	background-color: var(--wpds-color-background-surface-neutral-strong);
 }
 
 .ui-autocomplete li {
@@ -918,7 +918,7 @@ ul#add-to-blog-users {
 
 .form-table th,
 .form-wrap label {
-	color: #1d2327;
+	color: var(--wpds-color-foreground-content-neutral);
 	font-weight: 400;
 	text-shadow: none;
 	vertical-align: baseline;
@@ -1130,9 +1130,9 @@ table.form-table td .updated p {
 	padding: 16px 24px;
 	min-width: 255px;
 	max-width: 520px;
-	border: 1px solid rgba(0, 0, 0, 0.1);
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 	border-radius: 8px;
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 	box-sizing: border-box;
 }
 
@@ -1429,7 +1429,7 @@ table.form-table td .updated p {
 }
 
 .request-filesystem-credentials-dialog .ftp-password em {
-	color: #757575;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 .request-filesystem-credentials-dialog label {
@@ -1530,7 +1530,7 @@ table.form-table td .updated p {
 }
 
 .privacy_requests tr.status-request-failed td.check-column {
-	border-left-color: #cc1818;
+	border-left-color: var(--wpds-color-stroke-surface-error-strong);
 }
 
 .privacy_requests .export_personal_data_failed a {
@@ -1544,11 +1544,11 @@ table.form-table td .updated p {
 .status-label.status-request-pending {
 	font-weight: 400;
 	font-style: italic;
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 .status-label.status-request-failed {
-	color: #d63638;
+	color: var(--wpds-color-foreground-content-error-weak);
 	font-weight: 600;
 }
 

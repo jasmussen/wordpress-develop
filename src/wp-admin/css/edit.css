@@ -63,11 +63,11 @@
 	width: 100%;
 	outline: none;
 	margin: 0 0 3px;
-	background-color: #fff;
+	background-color: var(--wpds-color-background-interactive-neutral);
 }
 
 #titlediv #title-prompt-text {
-	color: #646970;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 	position: absolute;
 	font-size: 1.7em;
 	line-height: 1;
@@ -191,7 +191,7 @@ body.post-type-wp_navigation .inline-edit-status {
 	min-width: 255px;
 	border: 1px solid #c3c4c7;
 	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 }
 
 #trackback_url {
@@ -293,9 +293,9 @@ ul.add-menu-item-tabs li {
 ul.category-tabs li.tabs,
 ul.add-menu-item-tabs li.tabs,
 .wp-tab-active {
-	border: 1px solid #dcdcde;
-	border-bottom-color: #fff;
-	background-color: #fff;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
+	border-bottom-color: var(--wpds-color-background-surface-neutral-strong);
+	background-color: var(--wpds-color-background-surface-neutral-strong);
 }
 
 ul.category-tabs li,
@@ -571,7 +571,7 @@ form#tags-filter {
 	left: 50%;
 	width: 450px;
 	margin-left: -225px;
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 	box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
 	line-height: 1.5;
 	z-index: 1000005;
@@ -678,7 +678,7 @@ form#tags-filter {
 }
 
 #poststuff .stuffbox > h2 {
-	border-bottom: 1px solid #f0f0f1;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral-weak);
 }
 
 #poststuff .inside {
@@ -823,8 +823,8 @@ form#tags-filter {
 .health-check-header {
 	text-align: center;
 	margin: 0 0 1rem;
-	background: #fff;
-	border-bottom: 1px solid #dcdcde;
+	background: var(--wpds-color-background-surface-neutral-strong);
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .privacy-settings-title-section,
@@ -916,9 +916,9 @@ form#tags-filter {
 
 .privacy-settings-accordion-trigger,
 .health-check-accordion-trigger {
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 	border: 0;
-	color: #2c3338;
+	color: var(--wpds-color-foreground-content-neutral);
 	cursor: pointer;
 	display: flex;
 	font-weight: 400;
@@ -943,7 +943,7 @@ form#tags-filter {
 
 .privacy-settings-accordion-trigger:focus,
 .health-check-accordion-trigger:focus {
-	color: #1d2327;
+	color: var(--wpds-color-foreground-content-neutral);
 	border: none;
 	box-shadow: none;
 	outline-offset: -1px;
@@ -976,7 +976,7 @@ form#tags-filter {
 .privacy-settings-accordion-trigger .badge,
 .health-check-accordion-trigger .badge {
 	padding: 0.1rem 0.5rem 0.15rem;
-	color: #2c3338;
+	color: var(--wpds-color-foreground-content-neutral);
 	font-weight: 600;
 }
 
@@ -1025,7 +1025,7 @@ form#tags-filter {
 .health-check-accordion-panel {
 	margin: 0;
 	padding: 1em 1.5em;
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 }
 
 .privacy-settings-accordion-panel[hidden],
@@ -1167,7 +1167,7 @@ form#tags-filter {
 #postcustomstuff table {
 	margin: 0;
 	width: 100%;
-	border: 1px solid #dcdcde;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 	border-spacing: 0;
 	background-color: #f6f7f7;
 }
@@ -1366,8 +1366,8 @@ label.post-format-icon {
 	max-height: 200px;
 	overflow: auto;
 	padding: 0 0.9em;
-	border: solid 1px #dcdcde;
-	background-color: #fff;
+	border: solid 1px var(--wpds-color-stroke-surface-neutral);
+	background-color: var(--wpds-color-background-surface-neutral-strong);
 }
 
 div.tabs-panel-active {
@@ -1536,7 +1536,7 @@ p.popular-tags a {
 #poststuff .inside .the-tagcloud {
 	margin: 5px 0 10px;
 	padding: 8px;
-	border: 1px solid #dcdcde;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 	line-height: 1.2;
 	word-spacing: 3px;
 }
@@ -1558,7 +1558,7 @@ p.popular-tags a {
 	position: absolute;
 	z-index: 10000;
 	border: 1px solid #4f94d4;
-	background-color: #fff;
+	background-color: var(--wpds-color-background-surface-neutral-strong);
 }
 
 .wp-customizer .ac_results {

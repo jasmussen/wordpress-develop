@@ -131,7 +131,7 @@
 
 #submitted-on,
 .submitted-on {
-	color: #50575e;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 /* reply to comments */
@@ -778,7 +778,7 @@ th.sorted a span {
 }
 
 .view-switch a::before {
-	color: #757575;
+	color: var(--wpds-color-foreground-interactive-neutral-weak);
 	display: inline-block;
 	font: 400 20px/1 dashicons;
 	vertical-align: middle;
@@ -793,7 +793,7 @@ th.sorted a span {
 
 .view-switch a:hover::before,
 .view-switch a:focus::before {
-	color: #1e1e1e;
+	color: var(--wpds-color-foreground-interactive-neutral-weak-active);
 }
 
 .view-switch a.current::before {
@@ -871,7 +871,7 @@ p.pagenav {
 }
 
 .row-actions {
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 	font-size: 13px;
 	padding: 2px 0 0;
 	position: relative;
@@ -1179,7 +1179,7 @@ tr.inline-edit-row td {
 #bulk-titles,
 ul.cat-checklist {
 	height: 14em;
-	border: 1px solid #ddd;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 	margin: 0 0 5px;
 	padding: 0.2em 5px;
 	overflow-y: scroll;
@@ -1260,11 +1260,11 @@ ul.cat-checklist input[name="post_category[]"]:indeterminate::before {
 .plugins,
 .plugins th,
 .plugins td {
-	color: #000;
+	color: var(--wpds-color-foreground-content-neutral);
 }
 
 .plugins tr {
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 }
 
 .plugins p {
@@ -1426,7 +1426,7 @@ ul.cat-checklist input[name="post_category[]"]:indeterminate::before {
 
 .plugins tr.paused th.check-column,
 .plugins tr.paused td.check-column {
-	border-left: 4px solid #b32d2e;
+	border-left: 4px solid var(--wpds-color-stroke-surface-error-strong);
 }
 
 .plugins tr.paused th,
@@ -1436,7 +1436,7 @@ ul.cat-checklist input[name="post_category[]"]:indeterminate::before {
 
 .plugins tr.paused .plugin-title,
 .plugins .paused .dashicons-warning {
-	color: #b32d2e;
+	color: var(--wpds-color-foreground-content-error-weak);
 }
 
 .plugins .paused .error-display p,
@@ -1527,8 +1527,8 @@ ul.cat-checklist input[name="post_category[]"]:indeterminate::before {
 
 .plugin-card {
 	width: calc(50% - 8px);
-	background-color: #fff;
-	border: 1px solid rgba(0, 0, 0, 0.1);
+	background-color: var(--wpds-color-background-surface-neutral-strong);
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 	border-radius: 8px;
 	box-sizing: border-box;
 	overflow: hidden;
@@ -1668,7 +1668,7 @@ div.action-links,
 	clear: both;
 	padding: 16px;
 	background-color: #f6f7f7;
-	border-top: 1px solid rgba(0, 0, 0, 0.1);
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 	overflow: hidden;
 }
 
@@ -1732,13 +1732,13 @@ div.action-links,
 .plugin-card .column-compatibility .compatibility-incompatible::before {
 	content: "\f158";
 	content: "\f158" / "";
-	color: #d63638;
+	color: var(--wpds-color-foreground-content-error-weak);
 }
 
 .plugin-card .column-compatibility .compatibility-compatible::before {
 	content: "\f147";
 	content: "\f147" / "";
-	color: #007017;
+	color: var(--wpds-color-foreground-content-success-weak);
 }
 
 .plugin-card .notice {
@@ -2175,7 +2175,7 @@ div.action-links,
 	}
 
 	.plugins tr.active.paused {
-		border-left: 4px solid #b32d2e;
+		border-left: 4px solid var(--wpds-color-stroke-surface-error-strong);
 	}
 
 	.wp-list-table .column-primary .toggle-row {

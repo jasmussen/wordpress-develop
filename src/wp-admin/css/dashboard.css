@@ -278,7 +278,7 @@
 	grid-template-columns: repeat(3, 1fr);
 	gap: 32px;
 	align-self: flex-end;
-	background: #fff;
+	background: var(--wpds-color-background-surface-neutral-strong);
 	border: 1px solid #c3c4c7;
 	border-top: 0;
 	border-radius: 0 0 8px 8px;
@@ -560,7 +560,7 @@
 .community-events li {
 	margin: 0;
 	padding: 8px 12px;
-	color: #2c3338;
+	color: var(--wpds-color-foreground-content-neutral);
 }
 
 .community-events li:first-child {
@@ -622,8 +622,8 @@
 	margin-top: 0;
 	margin-bottom: 0;
 	padding: 12px;
-	border-top: 1px solid #f0f0f1;
-	color: #646970;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral-weak);
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 /* Safari 10 + VoiceOver specific: without this, the hidden text gets read out before the link. */
@@ -660,7 +660,7 @@ body #dashboard-widgets .postbox form .submit {
 
 /* stylelint-disable-next-line selector-class-pattern -- The class rssSummary can't be changed because of backward compatibility reasons. */
 .rssSummary {
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 	margin-top: 4px;
 }
 
@@ -680,7 +680,7 @@ body #dashboard-widgets .postbox form .submit {
 
 #dashboard_primary .rss-widget span,
 #dashboard_primary .rss-widget span.rss-date {
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 #dashboard_primary .rss-widget span.rss-date {
@@ -749,14 +749,14 @@ body #dashboard-widgets .postbox form .submit {
 /* Dashboard right now - Colors */
 
 #dashboard_right_now .sub {
-	color: #50575e;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 	background: #f6f7f7;
-	border-top: 1px solid #f0f0f1;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral-weak);
 	padding: 10px 12px 6px;
 }
 
 #dashboard_right_now .sub h3 {
-	color: #50575e;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 #dashboard_right_now .sub p {
@@ -812,7 +812,7 @@ body #dashboard-widgets .postbox form .submit {
 
 .js #dashboard_quick_press .drafts,
 .js #dashboard_quick_press .no-drafts {
-	border-top: 1px solid #f0f0f1;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral-weak);
 }
 
 #dashboard_quick_press .drafts abbr {
@@ -837,7 +837,7 @@ body #dashboard-widgets .postbox form .submit {
 }
 
 #dashboard_quick_press .drafts li time {
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 #dashboard_quick_press .drafts .draft-content {
@@ -864,7 +864,7 @@ body #dashboard-widgets .postbox form .submit {
 	padding: 0;
 	font-size: 14px;
 	font-weight: 400;
-	color: #1d2327;
+	color: var(--wpds-color-foreground-content-neutral);
 }
 
 #dashboard_quick_press .drafts h2 {
@@ -902,20 +902,20 @@ body #dashboard-widgets .postbox form .submit {
 }
 
 #dashboard_activity .no-activity p {
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 	font-size: 16px;
 }
 
 #dashboard_activity .subsubsub {
 	float: none;
-	border-top: 1px solid #f0f0f1;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral-weak);
 	margin: 0 -12px;
 	padding: 8px 12px 4px;
 }
 
 #dashboard_activity .subsubsub a .count,
 #dashboard_activity .subsubsub a.current .count {
-	color: #646970; /* white background on the dashboard but #f0f0f1 on list tables */
+	color: var(--wpds-color-foreground-content-neutral-weak); /* white background on the dashboard but #f0f0f1 on list tables */
 }
 
 #future-posts ul,
@@ -928,7 +928,7 @@ body #dashboard-widgets .postbox form .submit {
 	display: grid;
 	grid-template-columns: clamp(160px, calc(2vw + 140px), 200px) auto;
 	column-gap: 10px;
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 	padding: 4px 12px;
 }
 
@@ -938,7 +938,7 @@ body #dashboard-widgets .postbox form .submit {
 }
 
 .activity-block {
-	border-bottom: 1px solid #f0f0f1;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral-weak);
 	margin: 0 -12px 6px -12px;
 	padding: 8px 12px 4px;
 }
@@ -949,7 +949,7 @@ body #dashboard-widgets .postbox form .submit {
 }
 
 .activity-block .subsubsub li {
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 /* Dashboard activity widget - Comments */
@@ -986,7 +986,7 @@ body #dashboard-widgets .postbox form .submit {
 }
 
 #activity-widget #the-comment-list .comment-item:first-child {
-	border-top: 1px solid #f0f0f1;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral-weak);
 }
 
 #activity-widget #the-comment-list .unapproved {
@@ -1102,7 +1102,7 @@ body #dashboard-widgets .postbox form .submit {
 #latest-comments #the-comment-list .comment-meta {
 	line-height: 1.5;
 	margin: 0;
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 }
 
 #latest-comments #the-comment-list .comment-meta cite {
@@ -1142,7 +1142,7 @@ a.rsswidget {
 }
 
 .rss-widget span.rss-date {
-	color: #646970;
+	color: var(--wpds-color-foreground-content-neutral-weak);
 	font-size: 13px;
 	margin-left: 3px;
 }

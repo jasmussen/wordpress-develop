@@ -1596,17 +1596,17 @@ function wp_default_styles( $styles ) {
 	// Admin CSS.
 	$styles->add( 'wp-tooltip', "/wp-admin/css/wp-tooltip$suffix.css", array( 'dashicons' ) );
 	/*
-	 * The notice styles in common.css paint from design system tokens, which the
-	 * wp-theme stylesheet defines. The dependency is declared per stylesheet rather
+	 * common.css paints from design system tokens, which the wp-theme stylesheet
+	 * defines. The dependency is declared per stylesheet rather
 	 * than on the wp-admin bundle so that the tokens also load on screens that
 	 * enqueue common.css on its own.
 	 */
 	$styles->add( 'common', "/wp-admin/css/common$suffix.css", array( 'wp-theme' ) );
-	$styles->add( 'forms', "/wp-admin/css/forms$suffix.css" );
+	$styles->add( 'forms', "/wp-admin/css/forms$suffix.css", array( 'wp-theme' ) );
 	$styles->add( 'admin-menu', "/wp-admin/css/admin-menu$suffix.css" );
-	$styles->add( 'dashboard', "/wp-admin/css/dashboard$suffix.css" );
-	$styles->add( 'list-tables', "/wp-admin/css/list-tables$suffix.css" );
-	$styles->add( 'edit', "/wp-admin/css/edit$suffix.css" );
+	$styles->add( 'dashboard', "/wp-admin/css/dashboard$suffix.css", array( 'wp-theme' ) );
+	$styles->add( 'list-tables', "/wp-admin/css/list-tables$suffix.css", array( 'wp-theme' ) );
+	$styles->add( 'edit', "/wp-admin/css/edit$suffix.css", array( 'wp-theme' ) );
 	$styles->add( 'revisions', "/wp-admin/css/revisions$suffix.css" );
 	$styles->add( 'media', "/wp-admin/css/media$suffix.css" );
 	$styles->add( 'themes', "/wp-admin/css/themes$suffix.css" );
