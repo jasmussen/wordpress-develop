@@ -139,7 +139,7 @@
 #customize-theme-controls .move-widget-area {
 	display: none;
 	background: var(--wpds-color-background-surface-neutral-strong);
-	border: 1px solid #c3c4c7;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 	border-top: none;
 	cursor: auto;
 }
@@ -165,7 +165,7 @@
 	margin: 0;
 	padding: 13px 15px 15px 42px;
 	color: var(--wpds-color-foreground-content-neutral);
-	border-top: 1px solid #c3c4c7;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 	cursor: pointer;
 	-webkit-user-select: none;
 	user-select: none;
@@ -184,7 +184,7 @@
 }
 
 #customize-theme-controls .widget-area-select li:last-child {
-	border-bottom: 1px solid #c3c4c7;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 #customize-theme-controls .widget-area-select .selected {

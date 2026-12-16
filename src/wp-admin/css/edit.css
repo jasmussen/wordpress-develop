@@ -189,7 +189,7 @@ body.post-type-wp_navigation .inline-edit-status {
 .postbox {
 	position: relative;
 	min-width: 255px;
-	border: 1px solid #c3c4c7;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
 	background: var(--wpds-color-background-surface-neutral-strong);
 }
@@ -346,7 +346,7 @@ form#tags-filter {
 #post-status-info {
 	width: 100%;
 	border-spacing: 0;
-	border: 1px solid #c3c4c7;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 	border-top: none;
 	background-color: #f6f7f7;
 	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
@@ -396,7 +396,7 @@ form#tags-filter {
 
 .wp-editor-expand #wp-content-editor-tools {
 	z-index: 1000;
-	border-bottom: 1px solid #c3c4c7;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .wp-editor-expand #wp-content-editor-container {
@@ -410,7 +410,7 @@ form#tags-filter {
 }
 
 .wp-editor-expand #post-status-info {
-	border-top: 1px solid #c3c4c7;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .wp-editor-expand div.mce-toolbar-grp {
@@ -896,13 +896,13 @@ form#tags-filter {
 /* Accordions */
 .privacy-settings-accordion,
 .health-check-accordion {
-	border: 1px solid #c3c4c7;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .privacy-settings-accordion-heading,
 .health-check-accordion-heading {
 	margin: 0;
-	border-top: 1px solid #c3c4c7;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 	font-size: inherit;
 	line-height: inherit;
 	font-weight: 600;

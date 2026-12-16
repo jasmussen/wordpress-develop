@@ -196,7 +196,7 @@
 }
 
 .wp-customizer .menu-settings .menu-theme-locations {
-	border-top: 1px solid #c3c4c7;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .wp-customizer .menu-settings {

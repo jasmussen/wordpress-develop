@@ -5,7 +5,7 @@ html {
 
 body {
 	background: var(--wpds-color-background-surface-neutral-strong);
-	border: 1px solid #c3c4c7;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 	color: var(--wpds-color-foreground-content-neutral);
 	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
 	margin: 140px auto 25px;

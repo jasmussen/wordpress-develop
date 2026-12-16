@@ -365,7 +365,7 @@ input.bulk-select-switcher:focus + .bulk-select-button-label {
 
 .locations-edit-menu-link {
 	padding-right: 3px;
-	border-right: 1px solid #c3c4c7;
+	border-right: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 #menu-management .inside {
@@ -876,7 +876,7 @@ body.menu-max-depth-11 {
 	padding: 10px;
 	position: relative;
 	z-index: 10; /* Keep .item-title's shadow from appearing on top of .menu-item-settings */
-	border: 1px solid #c3c4c7;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 	border-top: none;
 	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
 }

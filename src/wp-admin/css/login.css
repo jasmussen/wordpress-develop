@@ -176,7 +176,7 @@ p {
 	font-weight: 400;
 	overflow: hidden;
 	background: var(--wpds-color-background-surface-neutral-strong);
-	border: 1px solid #c3c4c7;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
 }
 

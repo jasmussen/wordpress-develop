@@ -694,11 +694,11 @@ div#widgets-right .widget-top:hover,
 }
 
 .widgets-chooser ul {
-	border: 1px solid #c3c4c7;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .widgets-chooser li {
-	border-bottom: 1px solid #c3c4c7;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 	background: var(--wpds-color-background-surface-neutral-strong);
 	margin: 0;
 	position: relative;

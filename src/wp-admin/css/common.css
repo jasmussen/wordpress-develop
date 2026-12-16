@@ -198,7 +198,7 @@ p.popular-tags,
 .popular-tags,
 .feature-filter,
 .comment-ays {
-	border: 1px solid #c3c4c7;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
 }
 
@@ -496,12 +496,12 @@ code {
 
 .widefat thead th,
 .widefat thead td {
-	border-bottom: 1px solid #c3c4c7;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .widefat tfoot th,
 .widefat tfoot td {
-	border-top: 1px solid #c3c4c7;
+	border-top: 1px solid var(--wpds-color-stroke-surface-neutral);
 	border-bottom: none;
 }
 
@@ -820,7 +820,7 @@ img.emoji {
 }
 
 .stuffbox .hndle {
-	border-bottom: 1px solid #c3c4c7;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .quicktags {
@@ -1064,7 +1064,7 @@ th.action-links {
 	padding: 0 10px;
 	width: 100%;
 	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
-	border: 1px solid #c3c4c7;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 	background: var(--wpds-color-background-surface-neutral-strong);
 	color: var(--wpds-color-foreground-content-neutral-weak);
 	font-size: 13px;
@@ -1937,7 +1937,7 @@ p.auto-update-status {
 	margin: 0 20px -1px 0;
 	position: relative;
 	background-color: var(--wpds-color-background-surface-neutral-strong);
-	border: 1px solid #c3c4c7;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 	border-top: none;
 	box-shadow: 0 0 0 transparent;
 }
@@ -2104,7 +2104,7 @@ p.auto-update-status {
 	bottom: 0;
 	left: 150px;
 	right: 170px;
-	border: 1px solid #c3c4c7;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 	border-top: none;
 	border-bottom: none;
 	background: rgba(var(--wp-admin-theme-color--rgb), 0.08);
@@ -2157,7 +2157,7 @@ p.auto-update-status {
 }
 
 .contextual-help-tabs .active a {
-	border-color: #c3c4c7;
+	border-color: var(--wpds-color-stroke-surface-neutral);
 	color: #2c3338;
 }
 
@@ -2300,7 +2300,7 @@ html.wp-toolbar {
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
-	border-bottom: 1px solid #c3c4c7;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 .postbox-header .hndle {
@@ -2465,7 +2465,7 @@ html.wp-toolbar {
 
 .nav-tab {
 	float: left;
-	border: 1px solid #c3c4c7;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 	border-bottom: none;
 	margin-left: 0.5em; /* half the font size so set the font size properly */
 	padding: 5px 10px;
@@ -2513,7 +2513,7 @@ h3 .nav-tab, /* Back-compat for pre-4.4 */
 h1.nav-tab-wrapper, /* Back-compat for pre-4.4 */
 .wrap h2.nav-tab-wrapper, /* higher specificity to override .wrap > h2:first-child */
 .nav-tab-wrapper {
-	border-bottom: 1px solid #c3c4c7;
+	border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 	margin: 0;
 	padding-top: 9px;
 	padding-bottom: 0;
@@ -3171,7 +3171,7 @@ div.action-links {
 #plugin-information pre {
 	padding: 7px;
 	overflow: auto;
-	border: 1px solid #c3c4c7;
+	border: 1px solid var(--wpds-color-stroke-surface-neutral);
 }
 
 #plugin-information blockquote {
@@ -4461,13 +4461,13 @@ img {
 	h3 .nav-tab,
 	nav .nav-tab {
 		margin: 10px 10px 0 0;
-		border-bottom: 1px solid #c3c4c7;
+		border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 	}
 
 	.nav-tab-active:hover,
 	.nav-tab-active:focus,
 	.nav-tab-active:focus:active {
-		border-bottom: 1px solid #c3c4c7;
+		border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral);
 	}
 
 	.wp-filter .search-form.search-plugins label {
